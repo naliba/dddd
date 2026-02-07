@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 ขอโทษนะที่รัก 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Sarabun:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Welcome Screen - คลิกเพื่อเข้าเว็บและเล่นเพลง -->
+    <div class="welcome-overlay" id="welcomeOverlay" onclick="enterSite()">
+        <div class="welcome-content">
+            <div class="welcome-ribbon">🎀</div>
+            <h1 class="welcome-title">💕 มีข้อความถึงเธอ 💕</h1>
+            <p class="welcome-text">คลิกเพื่อเปิดดู</p>
+            <div class="welcome-icon">🐰</div>
+            <div class="welcome-hearts">
+                <span>💖</span><span>💕</span><span>💗</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Sparkles -->
+    <div class="sparkles" id="sparkles"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header with My Melody Style -->
+        <header class="header">
+            <div class="melody-ears">
+                <div class="ear left-ear"></div>
+                <div class="ear right-ear"></div>
+            </div>
+            <div class="ribbon-bow">
+                <div class="bow-left"></div>
+                <div class="bow-center"></div>
+                <div class="bow-right"></div>
+            </div>
+            <h1 class="title">🎀 ขอโทษนะครับ 🎀</h1>
+            <p class="subtitle">เค้ารู้ว่าเค้าผิดมากๆ... ให้อภัยเค้าได้มั้ย? 🥺</p>
+        </header>
+
+        <!-- Apology Card -->
+        <div class="apology-card">
+            <div class="card-decoration">
+                <span class="star">✨</span>
+                <span class="heart">💖</span>
+                <span class="star">✨</span>
+            </div>
+
+            <div class="message-section">
+                <h2>💌 ข้อความจากซอฟ 💌</h2>
+                <div class="message-box">
+                    <p class="love-message">
+                        ที่รักคนเก่งของเค้า... 💕
+                        <br><br>
+                        เค้ารู้ว่าเธอเสียใจมากๆและเสียความรู้สึกมากๆเค้าขอโทษมากๆเลยขอโทษเป็นพันครั้งขอโทษล้านๆรอบๆเลยเค้ารู้สึกผิดกับเธอมากๆเค้ารักเธอมากๆ
+                        เค้าไม่อยากเสียเธอไปเลยเค้าอยากขอโอกาสอีกครั้งให้เค้าได้พิสูจน์ตัวเองอีกครั้งปรับความเข้าใจกับเค้านะเค้าร้องให้ทุกวันเลยเค้ารักเธอมากจริงๆไม่รู้เธอเกลียดเค้าไปหรือยังขอโทษสำหรับทุกอย่างเลยนะ
+                        <br><br>
+                        เธอคือคนที่สำคัญที่สุดในชีวิตเค้าแล้วเธอคือข้อยกเว้นทุกอย่างสำหรับเค้า
+                        ขอโอกาสให้่เค้าได้มั้ยครับ 🥺
+                        <br><br>
+                        เค้ารักเธอที่สุดเลยนะ... รักเธอมากๆๆเลย💗
+                    </p>
+                </div>
+            </div>
+
+            <!-- GIF Section -->
+            <div class="gif-section">
+                <h2>🌸 ภาพน่ารักๆ ส่งให้อ้วน 🌸</h2>
+                <div class="gif-gallery" id="gifGallery">
+                    <!-- GIF ตั้งต้น -->
+                    <div class="gif-frame">
+                        <img src="https://media.tenor.com/xtB50JWEVdUAAAAm/kiss.webp" alt="Kiss GIF" class="gif-image">
+                    </div>
+                    <div class="gif-frame">
+                        <img src="https://media.tenor.com/qCLVArJBlaEAAAAm/tkthao219-bubududu.webp" alt="Bubududu GIF"
+                            class="gif-image">
+                    </div>
+                    <div class="gif-frame">
+                        <img src="https://media.tenor.com/E_4YticB6-EAAAAm/melodyiu.webp" alt="Melody GIF"
+                            class="gif-image">
+                    </div>
+                    <!-- GIF ที่เพิ่มเองจะอยู่ต่อจากนี้ -->
+                </div>
+
+                <!-- Custom GIF Upload -->
+
+            </div>
+
+            <!-- Interactive Section -->
+            <div class="interactive-section">
+                <h2>💝 จะยอมกลับมาจับมือกับเค้าอีกมั้ย? 💝</h2>
+                <div class="choice-group">
+                    <!-- ตัวเลือกที่ 1 -->
+                    <div class="choice-card yes-card" onclick="chooseOption('yes')">
+                        <div class="choice-gif" id="yesGif">
+                            <img src="https://media.tenor.com/HpDpJeMwzQgAAAAM/i-love-you-love.gif" alt="Love GIF">
+                        </div>
+                        <div class="choice-text">มาเริ่มใหม่กันอีกครั้ง</div>
+                    </div>
+
+                    <!-- ตัวเลือกที่ 2 -->
+                    <div class="choice-card maybe-card" onclick="chooseOption('maybe')">
+                        <div class="choice-gif" id="maybeGif">
+                            <img src="https://media.tenor.com/G7MkoErk7aoAAAAm/bubu-dudu-sseeyall.webp"
+                                alt="Bubu Dudu GIF">
+                        </div>
+                        <div class="choice-text">ขอทบทวนอีกครั้งได้มั้ย</div>
+                    </div>
+
+                    <!-- ตัวเลือกที่ 3 -->
+                    <div class="choice-card no-card" onclick="chooseOption('no')">
+                        <div class="choice-gif" id="noGif">
+                            <img src="https://media.tenor.com/TdMbgBUm0coAAAAm/catmintmeow.webp" alt="Cat GIF">
+                        </div>
+                        <div class="choice-text">ไม่แล้ว พอแล้ว</div>
+                    </div>
+                </div>
+                <div class="reaction-display" id="reactionDisplay"></div>
+            </div>
+
+            <!-- Love Counter -->
+
+            <!-- Love Counter -->
+            <div class="love-counter">
+                <div class="counter-box">
+                    <span class="counter-icon">💕</span>
+                    <span class="counter-text">ความรักที่มีให้เธอ:</span>
+                    <span class="counter-number" id="loveCounter">∞</span>
+                </div>
+                <button class="heart-rain-btn" onclick="createHeartRain()">
+                    <span>💖 ฝนหัวใจตก 💖</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-decoration">
+                <span>🌸</span>
+                <span>💕</span>
+                <span>🎀</span>
+                <span>💕</span>
+                <span>🌸</span>
+            </div>
+            <p class="footer-text">สร้างด้วยความรัก... เพื่อเธอคนเดียว 💗</p>
+            <div class="my-melody-icon">🐰</div>
+        </footer>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <!-- ใส่ไฟล์เพลงที่นี่ - สามารถใช้ไฟล์ในเครื่องหรือ URL -->
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Control Button -->
+    <div class="music-control" id="musicControl" onclick="toggleMusic()">
+        <span id="musicIcon">🎵</span>
+        <span class="music-text" id="musicText">คลิกเพื่อเปิดเพลง</span>
+    </div>
+
+    <!-- Popup Overlay -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup-content">
+            <div class="popup-header">
+                <span class="popup-ribbon">🎀</span>
+            </div>
+            <div class="popup-message" id="popupMessage"></div>
+            <button class="popup-close" onclick="closePopup()">ปิด 💕</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
